@@ -26,11 +26,12 @@ Desenvolvedor em formação com foco em **Back-end** e **Banco de Dados**, const
 ### 📊 Estatísticas no GitHub
 
 <div align="center">
-  <a href="https://github.com[jujupiterg]">
-    <img height="170em" src="https://vercel.app[jujupiterg]&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-    <img height="170em" src="https://vercel.app[jujupiterg]&layout=compact&langs_count=6&theme=tokyonight"/>
+  <a href="https://github.com[seu-usuario]">
+    <img height="170em" src="https://vercel.app[seu-usuario]&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+    <img height="170em" src="https://vercel.app[seu-usuario]&layout=compact&langs_count=6&theme=tokyonight"/>
   </a>
 </div>
+
 
 ---
 
