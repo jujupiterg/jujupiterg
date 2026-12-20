@@ -22,13 +22,12 @@ Desenvolvedor em formação com foco em **Back-end** e **Banco de Dados**, const
 </div>
 
 ---
-
 ### 📊 Estatísticas no GitHub
 
 <div align="center">
-  <a href="https://github.com[seu-usuario]">
-    <img height="170em" src="https://vercel.app[seu-usuario]&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-    <img height="170em" src="https://vercel.app[seu-usuario]&layout=compact&langs_count=6&theme=tokyonight"/>
+  <a href="https://github.com">
+    <img height="170em" src="https://vercel.app"/>
+    <img height="170em" src="https://vercel.app"/>
   </a>
 </div>
 
@@ -37,6 +36,6 @@ Desenvolvedor em formação com foco em **Back-end** e **Banco de Dados**, const
 
 ### 🌐 Conecte-se comigo
 
-<a href="[https://linkedin.com[seu-linkedin]](https://www.linkedin.com/in/j%C3%BAlia-rodrigues-dani-008162303?utm_source=share_via&utm_content=profile&utm_medium=member_android)" target="_blank">
+<a href="[[https://linkedin.com[seu-linkedin]](https://www.linkedin.com/in/j%C3%BAlia-rodrigues-dani-008162303?utm_source=share_via&utm_content=profile&utm_medium=member_android](https://www.linkedin.com/in/j%C3%BAlia-rodrigues-dani-008162303?utm_source=share_via&utm_content=profile&utm_medium=member_android)" target="_blank">
   <img src="https://shields.io" target="_blank">
 </a> 
