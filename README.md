@@ -1,16 +1,41 @@
-## Hi there 👋
+# Olá! Eu sou a Júlia 👋
 
-<!--
-**jujupiterg/jujupiterg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor em formação com foco em **Back-end** e **Banco de Dados**, construindo projetos práticos e aprimorando minhas habilidades em desenvolvimento de software.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Sobre mim
+- 🔭 Atualmente desenvolvendo projetos em **Java** e modelando bancos de dados com **MySQL**
+- 🌱 Estudando boas práticas de programação orientada a objetos, SQL e controle de versão
+- 🤖 FIRST Robotics Competition Mentor!
+
+
+---
+
+### 🛠️ Tecnologias e Ferramentas
+
+<div style="display: inline_block"><br>
+  <img align="center" alt="Java" height="40" width="50" src="https://jsdelivr.net" />
+  <img align="center" alt="MySQL" height="40" width="50" src="https://jsdelivr.net" />
+  <img align="center" alt="Git" height="40" width="50" src="https://jsdelivr.net" />
+  <img align="center" alt="GitHub" height="40" width="50" src="https://jsdelivr.net" />
+</div>
+
+---
+
+### 📊 Estatísticas no GitHub
+
+<div align="center">
+  <a href="https://github.com[jujupiterg]">
+    <img height="170em" src="https://vercel.app[jujupiterg]&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+    <img height="170em" src="https://vercel.app[jujupiterg]&layout=compact&langs_count=6&theme=tokyonight"/>
+  </a>
+</div>
+
+---
+
+### 🌐 Conecte-se comigo
+
+<a href="[https://linkedin.com[seu-linkedin]](https://www.linkedin.com/in/j%C3%BAlia-rodrigues-dani-008162303?utm_source=share_via&utm_content=profile&utm_medium=member_android)" target="_blank">
+  <img src="https://shields.io" target="_blank">
+</a> 
